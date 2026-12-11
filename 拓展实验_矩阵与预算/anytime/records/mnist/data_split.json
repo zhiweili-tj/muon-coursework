@@ -1,0 +1,40 @@
+{
+  "dataset": "MNIST",
+  "split_seed": 20261115,
+  "training_count": 54000,
+  "validation_count": 6000,
+  "official_test_count": 10000,
+  "train_class_counts": [
+    5331,
+    6068,
+    5362,
+    5518,
+    5258,
+    4879,
+    5326,
+    5638,
+    5266,
+    5354
+  ],
+  "validation_class_counts": [
+    592,
+    674,
+    596,
+    613,
+    584,
+    542,
+    592,
+    627,
+    585,
+    595
+  ],
+  "split_disjoint": true,
+  "normalization": "pixel / 255",
+  "augmentation": null,
+  "test_loaded_this_phase": false,
+  "test_policy": "No test-file reads in smoke/development/freeze; confirm requires frozen validation-only selection",
+  "data_files_checked": [
+    "train-images-idx3-ubyte.gz",
+    "train-labels-idx1-ubyte.gz"
+  ]
+}

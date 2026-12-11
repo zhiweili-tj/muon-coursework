@@ -1,0 +1,5 @@
+dataset,budget,metric,comparison,n_training_seeds,mean,ci95_low,ci95_high,interpretation
+Fashion-MNIST,steps,test_ce,muon_minus_adamw,5,-0.022713665247877445,-0.027725522578503876,-0.017701807917251015,descriptive unadjusted paired t interval
+Fashion-MNIST,time,test_ce,muon_minus_adamw,5,-0.023312814770787484,-0.030744717217600984,-0.015880912323973984,descriptive unadjusted paired t interval
+MNIST,steps,test_ce,muon_minus_adamw,5,-0.010971025952814625,-0.016302551955677785,-0.005639499949951466,descriptive unadjusted paired t interval
+MNIST,time,test_ce,muon_minus_adamw,5,-0.008583005962697223,-0.016432562904631777,-0.0007334490207626682,descriptive unadjusted paired t interval

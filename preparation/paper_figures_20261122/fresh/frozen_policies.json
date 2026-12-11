@@ -1,0 +1,52 @@
+{
+  "weights": {
+    "minimax_pure": {
+      "early": 0.0,
+      "middle": 1.0,
+      "late": 0.0,
+      "uniform": 0.0,
+      "rank_high": 0.0,
+      "rank_low": 0.0,
+      "random_clock": 0.0
+    },
+    "minimax_mixed": {
+      "early": 0.18208694478432053,
+      "middle": 0.6716402222441371,
+      "late": 0.1462728329715422,
+      "uniform": 0.0,
+      "rank_high": 0.0,
+      "rank_low": 0.0,
+      "random_clock": 0.0
+    },
+    "uniform_lottery": {
+      "early": 0.14285714285714285,
+      "middle": 0.14285714285714285,
+      "late": 0.14285714285714285,
+      "uniform": 0.14285714285714285,
+      "rank_high": 0.14285714285714285,
+      "rank_low": 0.14285714285714285,
+      "random_clock": 0.14285714285714285
+    }
+  },
+  "seeds": {
+    "mnist": [
+      82109,
+      82129,
+      82141,
+      82153,
+      82169,
+      82183
+    ],
+    "fashion": [
+      82301,
+      82307,
+      82339,
+      82349,
+      82361,
+      82373
+    ]
+  },
+  "prior_tables": 47,
+  "prior_seed_count": 126,
+  "new_seed_count": 12
+}

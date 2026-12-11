@@ -1,0 +1,33 @@
+{
+  "text": {
+    "source": "https://raw.githubusercontent.com/karpathy/char-rnn/master/data/tinyshakespeare/input.txt",
+    "characters": 1115394,
+    "bounds": [
+      0,
+      1003854,
+      1059624,
+      1115394
+    ],
+    "training_characters": 65,
+    "vocab_with_unk": 66,
+    "unknown_counts": [
+      0,
+      0,
+      0
+    ],
+    "eval_windows": 256,
+    "eval_targets_per_split": 16384
+  },
+  "digits": {
+    "source": "sklearn.datasets.load_digits / UCI Optical Recognition of Handwritten Digits",
+    "sklearn": "1.4.2",
+    "n": 1797,
+    "sizes": [
+      1077,
+      360,
+      360
+    ],
+    "split_seed": 20261029,
+    "normalization": "fixed pixel range division by 16"
+  }
+}

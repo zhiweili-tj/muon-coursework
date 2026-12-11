@@ -1,0 +1,35 @@
+{
+  "split_seed": 20261112,
+  "training_count": 54000,
+  "validation_count": 6000,
+  "official_test_count": 10000,
+  "split_disjoint": true,
+  "train_class_counts": [
+    5400,
+    5400,
+    5400,
+    5400,
+    5400,
+    5400,
+    5400,
+    5400,
+    5400,
+    5400
+  ],
+  "validation_class_counts": [
+    600,
+    600,
+    600,
+    600,
+    600,
+    600,
+    600,
+    600,
+    600,
+    600
+  ],
+  "normalization": "fixed pixel range / 255",
+  "augmentation": null,
+  "test_policy": "Read only after frozen selection in confirm phase; no test during development or smoke",
+  "test_loaded_this_phase": false
+}

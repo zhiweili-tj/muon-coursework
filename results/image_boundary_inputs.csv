@@ -1,0 +1,9 @@
+dataset,filename,bytes,md5,url
+mnist,train-images-idx3-ubyte.gz,9912422,f68b3c2dcbeaaa9fbdd348bbdeb94873,https://ossci-datasets.s3.amazonaws.com/mnist/train-images-idx3-ubyte.gz
+mnist,train-labels-idx1-ubyte.gz,28881,d53e105ee54ea40749a09fcbcd1e9432,https://ossci-datasets.s3.amazonaws.com/mnist/train-labels-idx1-ubyte.gz
+mnist,t10k-images-idx3-ubyte.gz,1648877,9fb629c4189551a2d022fa330f9573f3,https://ossci-datasets.s3.amazonaws.com/mnist/t10k-images-idx3-ubyte.gz
+mnist,t10k-labels-idx1-ubyte.gz,4542,ec29112dd5afa0611ce80d1b7f02629c,https://ossci-datasets.s3.amazonaws.com/mnist/t10k-labels-idx1-ubyte.gz
+fashion,train-images-idx3-ubyte.gz,26421880,8d4fb7e6c68d591d4c3dfef9ec88bf0d,https://raw.githubusercontent.com/zalandoresearch/fashion-mnist/master/data/fashion/train-images-idx3-ubyte.gz
+fashion,train-labels-idx1-ubyte.gz,29515,25c81989df183df01b3e8a0aad5dffbe,https://raw.githubusercontent.com/zalandoresearch/fashion-mnist/master/data/fashion/train-labels-idx1-ubyte.gz
+fashion,t10k-images-idx3-ubyte.gz,4422102,bef4ecab320f06d8554ea6380940ec79,https://raw.githubusercontent.com/zalandoresearch/fashion-mnist/master/data/fashion/t10k-images-idx3-ubyte.gz
+fashion,t10k-labels-idx1-ubyte.gz,5148,bb300cfdad3c16e7a12a480ee83cd310,https://raw.githubusercontent.com/zalandoresearch/fashion-mnist/master/data/fashion/t10k-labels-idx1-ubyte.gz

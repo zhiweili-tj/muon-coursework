@@ -1,0 +1,47 @@
+{
+  "selected": {
+    "steps": {
+      "adamw": {
+        "hidden_lr": 0.006,
+        "rho": 0.0003,
+        "grid_index": 5,
+        "val_ce_mean": 0.30849195558725917
+      },
+      "muon": {
+        "hidden_lr": 0.0025,
+        "rho": 0.0003,
+        "grid_index": 1,
+        "val_ce_mean": 0.2939795599161427
+      }
+    },
+    "time": {
+      "adamw": {
+        "hidden_lr": 0.006,
+        "rho": 0.0003,
+        "grid_index": 5,
+        "val_ce_mean": 0.3167223416312465
+      },
+      "muon": {
+        "hidden_lr": 0.0025,
+        "rho": 0.0003,
+        "grid_index": 1,
+        "val_ce_mean": 0.2966984970898575
+      }
+    }
+  },
+  "development_seeds": [
+    1901,
+    1907
+  ],
+  "confirm_seeds": [
+    1913,
+    1931,
+    1933,
+    1949,
+    1951
+  ],
+  "criterion": "Two-seed mean final validation CE; exact ties use fixed grid order",
+  "development_test_accessed": false,
+  "client_design_date": "2026-11-14",
+  "client_execution_date": "2026-11-15"
+}

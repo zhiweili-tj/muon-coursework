@@ -1,0 +1,10 @@
+{
+  "canonical_url": "https://github.com/karpathy/char-rnn/blob/master/data/tinyshakespeare/input.txt",
+  "download_url": "https://cdn.jsdelivr.net/gh/karpathy/char-rnn@master/data/tinyshakespeare/input.txt",
+  "errors": [
+    {
+      "url": "https://github.com/karpathy/char-rnn/raw/refs/heads/master/data/tinyshakespeare/input.txt",
+      "error": "TimeoutError: The read operation timed out"
+    }
+  ]
+}

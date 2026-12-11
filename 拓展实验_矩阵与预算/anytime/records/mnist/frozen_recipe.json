@@ -1,0 +1,14 @@
+{
+  "adamw": {
+    "hidden_lr": 0.006,
+    "rho": 0.0003,
+    "grid_index": 5,
+    "val_ce_mean": 0.0843020152974227
+  },
+  "muon": {
+    "hidden_lr": 0.0025,
+    "rho": 0.0003,
+    "grid_index": 1,
+    "val_ce_mean": 0.07061610677980001
+  }
+}

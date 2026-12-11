@@ -1,0 +1,7 @@
+condition,first_step,last_step,comparisons,scheduled_loss_momentum_wins,scheduled_loss_ties,scheduled_loss_median_seed_win_fraction,best_loss_momentum_wins,best_loss_ties,best_loss_median_seed_win_fraction,momentum_zero_steps,momentum_scheduled_increases_loss,batch_zero_steps,batch_scheduled_increases_loss
+1,2,32,372,119,0,0.32258064516129037,120,0,0.33870967741935487,53,78,0,0
+16,2,32,372,75,0,0.22580645161290322,86,0,0.24193548387096775,46,70,0,0
+64,2,32,372,70,0,0.1774193548387097,68,0,0.1935483870967742,52,74,0,0
+1,33,96,768,2,0,0.0,2,0,0.0,81,145,0,0
+16,33,96,768,1,0,0.0,5,0,0.0,19,70,0,0
+64,33,96,768,1,0,0.0,3,0,0.0,40,119,0,0
