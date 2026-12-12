@@ -109,7 +109,7 @@ def plot(path, folder, forks=None):
     end.annotate(f"{center:.2f}%",(.50,center),xytext=(0,10),textcoords="offset points",
                  ha="center",va="bottom",size=9,weight="bold",color=TEAL)
     fig.text(.084,.917,"a   一步的领先能保留多久",fontsize=9.3,weight="bold")
-    fig.text(.555,.917,"b   第 96 步的每一对模型",fontsize=9.3,weight="bold")
+    fig.text(.555,.917,"b   第 96 步哪组损失更低？",fontsize=9.3,weight="bold")
     right.set_xlim(-5.1,8.65)
     right.axvline(0,color=GRAY,lw=.85,ls=(0,(3,2)),zorder=1)
     y=pack_points(raw,right,4.75)
@@ -123,7 +123,7 @@ def plot(path, folder, forks=None):
             marks=right.scatter(raw[mask],y[mask],s=15.6,facecolors=fill,edgecolors=color,linewidths=.70,marker=marker,zorder=3)
             marks.set_gid("fork-reference-lower" if color==COPPER else "fork-branch-lower" if color==TEAL else "fork-tied")
     if np.any(raw==0): raise ValueError("Update directional labels to also name ties.")
-    for x,align,color,mask,label in [(-4.95,"left",COPPER,raw<0,"原模型较低"),(8.4,"right",TEAL,raw>0,"副本较低")]:
+    for x,align,color,mask,label in [(-4.95,"left",COPPER,raw<0,"始终用动量"),(8.4,"right",TEAL,raw>0,"只换一步方向")]:
         right.text(x,.94,label+" "+str(mask.sum())+" 对",transform=right.get_xaxis_transform(),ha=align,va="top",fontsize=7.85,color=color)
     right.set(yticks=[],xticks=[-4,-2,0,2,4,6,8],xlabel="训练损失相对降幅（%）")
     right.spines["left"].set_visible(False)

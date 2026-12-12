@@ -6,7 +6,7 @@
   <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
    <cc:Work>
     <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
-    <dc:date>2026-12-02T22:01:31.273724</dc:date>
+    <dc:date>2026-12-12T15:12:40.014958</dc:date>
     <dc:format>image/svg+xml</dc:format>
     <dc:creator>
      <cc:Agent>
@@ -626,17 +626,17 @@ z
     </g>
    </g>
    <g id="text_22">
-    <text style="font-size: 7.85px; font-family: 'Hiragino Sans GB', 'DejaVu Sans'; text-anchor: start; fill: #af593d" x="250.622156" y="52.13806" transform="rotate(-0 250.622156 52.13806)">原模型较低 30 对</text>
+    <text style="font-size: 7.85px; font-family: 'Hiragino Sans GB', 'DejaVu Sans'; text-anchor: start; fill: #af593d" x="250.622156" y="52.13806" transform="rotate(-0 250.622156 52.13806)">始终用动量 30 对</text>
    </g>
    <g id="text_23">
-    <text style="font-size: 7.85px; font-family: 'Hiragino Sans GB', 'DejaVu Sans'; text-anchor: end; fill: #176a6b" x="433.257037" y="52.13806" transform="rotate(-0 433.257037 52.13806)">副本较低 78 对</text>
+    <text style="font-size: 7.85px; font-family: 'Hiragino Sans GB', 'DejaVu Sans'; text-anchor: end; fill: #176a6b" x="433.257037" y="52.13806" transform="rotate(-0 433.257037 52.13806)">只换一步方向 78 对</text>
    </g>
   </g>
   <g id="text_24">
    <text style="font-weight: 700; font-size: 9.3px; font-family: 'Hiragino Sans GB', 'DejaVu Sans'; text-anchor: start; fill: #253747" x="37.621417" y="15.528189" transform="rotate(-0 37.621417 15.528189)">a   一步的领先能保留多久</text>
   </g>
   <g id="text_25">
-   <text style="font-weight: 700; font-size: 9.3px; font-family: 'Hiragino Sans GB', 'DejaVu Sans'; text-anchor: start; fill: #253747" x="248.570079" y="15.528189" transform="rotate(-0 248.570079 15.528189)">b   第 96 步的每一对模型</text>
+   <text style="font-weight: 700; font-size: 9.3px; font-family: 'Hiragino Sans GB', 'DejaVu Sans'; text-anchor: start; fill: #253747" x="248.570079" y="15.528189" transform="rotate(-0 248.570079 15.528189)">b   第 96 步哪组损失更低？</text>
   </g>
  </g>
  <defs>
