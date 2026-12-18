@@ -53,25 +53,28 @@ def spectrum(ax):
     ax.axis('off')
 
 def main():
-    families=['Microsoft YaHei','Noto Sans CJK SC','SimHei']
+    families=('Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Source Han Sans SC', 'PingFang SC', 'WenQuanYi Micro Hei', 'SimHei')
     for family in families:
         try:
             findfont(family,fallback_to_default=False)
             break
         except ValueError:
             continue
+    else:
+        raise RuntimeError("Install a Chinese font such as Noto Sans CJK SC and restart Matplotlib.")
     plt.rcParams.update({'font.family':[family,'DejaVu Sans'],'mathtext.fontset':'stix',
                          'font.size':9,'text.color':INK,'svg.fonttype':'none','axes.unicode_minus':False})
     fig=plt.figure(figsize=(158/25.4,51/25.4),facecolor='white')
     for x,letter,title in [(.015,'a','AdamW 的坐标尺度'),(.505,'b','Muon 的理想矩阵方向')]:
         fig.text(x,.92,letter,fontsize=10,fontweight='bold',va='center',ha='left')
-        fig.text(x+.038,.92,title,fontsize=9.4,va='center',ha='left')
+        fig.text(x+.038,.92,title,fontsize=9.1,fontweight='bold',va='center',ha='left')
     metric(fig.add_axes([.013,.08,.458,.71]))
     spectrum(fig.add_axes([.51,.055,.47,.76]))
     out=ROOT/'figures'
     out.mkdir(exist_ok=True)
     fig.savefig(out/'final_geometry.png',dpi=600)
     fig.savefig(out/'final_geometry.svg')
+    fig.savefig(out/'final_geometry.pdf')
     plt.close(fig)
 
 if __name__=='__main__':

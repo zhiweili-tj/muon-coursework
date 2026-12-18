@@ -61,8 +61,11 @@ def plot(path, heldout_path, folder):
         trajectory.fill_between(x, center-half, center+half, fc=color, lw=0, alpha=.13)
         trajectory.plot(x, center, line, color=color, marker=marker, ms=3, mfc="white",
                         mec=color, mew=.7, lw=1.25, zorder=3, label=label)
+    # The short schedule finishes annealing at 3,600 steps. Both runs continue.
+    trajectory.axvline(SCHEDULES[0]/1000, color=GRAY, ls=(0, (2.3, 2.3)), lw=.70, zorder=1)
     trajectory.axhline(0, color=GRAY, lw=.7, zorder=1)
-    trajectory.set(xlim=(-.40, 20.55), xticks=[0, 5, 10, 15, 20],
+    trajectory.set(xlim=(-.40, 20.55), xticks=[0, 3.6, 10, 15, 20],
+                   xticklabels=["0", "3.6", "10", "15", "20"],
                    ylim=(-.112, .108), yticks=[-.10, -.05, 0, .05, .10],
                    xlabel="更新步数（千步）", ylabel="交叉熵差（纳特/图）")
     trajectory.legend(loc="upper right", frameon=False, fontsize=7.7,

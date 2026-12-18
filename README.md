@@ -1,6 +1,15 @@
 # Muon 的矩阵更新与步长选择 · 仿真代码
 
-## 重画正文中的图 1 至图 3
+## 论文第 18 页的复算命令
+
+在解压目录执行。重画图 1 至图 4 和汇总表 1、表 2 使用包内记录，不需下载图像。重新计算轨迹会写回 `results/`。建议把新结果与压缩包中的原记录分开保存。下文早期实验保留了当时的图号，本版以 PDF 的第 18 页为准。
+
+- **矩阵回归和收敛核查**使用 Python 3.12、NumPy 2.3.5，绘图使用 Matplotlib 3.11.2 和系统中文字体。表 A1 用 `python source/check_convergence.py` 复算。用 NumPy 1.26.4 另算一次可以核对第 10 页的环境比较，先保存两次的 `results/convergence_summary.csv`，按 `method` 和 `T` 对齐，比较 `best_nuclear` 及 `violations` 是否大于零。
+- **限时训练与图像统计**使用 Python 3.12、NumPy 1.26.4、SciPy 1.13.0、PyTorch 2.3.0 和 scikit-learn 1.4.2。表 B2 来自首轮限时训练，表 2 是两档峰值在同一批种子上的重新计时。两表的测试结果分别保存在 `results/image_boundary_summary_both.csv` 和 `results/paired_time_rates_summary.csv`。限时重训受机器和负载影响。
+- **第 15 页字符预测**见 `拓展实验_矩阵与预算/context/`。在 `effects.csv` 取 `group=all`。完整上文一行为 Muon 减 AdamW，文中以“少了多少”表述，取相反数并对调区间端点。上文从 4 个字符增加到 64 个时，两组降幅之差见 `context_gain_interaction_L4_L64`。逐种子记录在同目录的 `results.csv`。
+- **附录图件**用 `python source/plot_geometry.py` 重画图 A1，用 `python source/course_evidence.py` 重画图 A2，用 `python 拓展实验_矩阵与预算/rotation/plot_rotation.py` 重画图 B3。图 B3 保存在脚本所在目录。图 C1 的逐时点记录在 `preparation/phase_budget_20261122/` 下的 `mnist/curves.csv` 和 `fashion/curves.csv` 中。
+
+## 重画正文中的图 1 至图 4
 
 在仿真包的解压目录运行下列命令。
 
@@ -12,7 +21,7 @@
 
 三幅图分别保存为 `figures/local_descent`、`figures/regression_directions` 和 `figures/fork_persistence`，每幅均有用于排版的 PDF、可编辑的 SVG 和用于预览的 PNG。
 
-服饰分类图的左幅给出首轮逐时点的配对差与 95% 区间，右幅比较新种子在短、长日程下的验证损失。每条细线连接同一种子、同一峰值下的两个损失值。图注给出两项损失增量之差及其 95% 配对区间，各峰值的损失增量及其区间见正文附录 B。`results/fashion_schedule_confirm_summary.csv` 保留这些统计量的完整数值，主要比较为 `interaction`，即小峰值的损失增量减去大峰值的损失增量。
+运行 `python source/plot_fashion_schedule.py` 重画图 4。左幅给出首轮逐时点的配对差与 95% 区间，右幅比较新种子在短、长日程下的验证损失。每条细线连接同一种子、同一峰值下的两个损失值。图注给出两项损失增量之差及其 95% 配对区间，各峰值的损失增量及其区间见正文附录 B。`results/fashion_schedule_confirm_summary.csv` 保留这些统计量的完整数值，主要比较为 `interaction`，即小峰值的损失增量减去大峰值的损失增量。
 
 ## 学习率选择对开发种子的敏感程度
 
@@ -26,7 +35,7 @@
 
 ## 课程论文版的离线复算
 
-从仿真包解压目录运行下列命令。前三条读取已有训练记录，第四条重新计算矩阵回归轨迹。它们都可以离线运行。
+从仿真包解压目录运行下列命令。前三条读取已有训练记录，后两条重新计算矩阵回归轨迹。它们都可以离线运行。
 
 - `python source/regression_grid_check.py summarize` 从保留开发与确认标记的逐训练记录复算回归实验在两种风险尺度下的配对比值，写入 `results/regression_prediction_risk.csv`（逐条件及合并，共 8 行）。各方法分别用三个开发种子选定学习率，24 个确认种子各有三个条件数。每次先给有、无动量两种方法各自的超额风险加回不可约损失 0.0032，再在相同种子和条件内求比值，即可估计总预测风险比。前者反映可由模型消除的误差，后者也计入观测噪声。
 - `python source/confirm_fashion_schedule.py summarize` 从服饰复验的 24 条终点记录计算六个新种子的配对差和区间，写入 `reproduced/fashion_confirm/`。

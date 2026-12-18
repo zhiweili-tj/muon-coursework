@@ -16,7 +16,9 @@ def figure():
     with (ROOT/"endpoints.csv").open(encoding="utf8") as f:
         rows=list(csv.DictReader(f))
     fonts={f.name for f in font_manager.fontManager.ttflist}
-    cjk=next(f for f in ("Microsoft YaHei","Noto Sans CJK SC","SimHei") if f in fonts)
+    cjk=next((f for f in ('Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans CJK SC', 'Source Han Sans SC', 'PingFang SC', 'WenQuanYi Micro Hei', 'SimHei') if f in fonts), None)
+    if not cjk:
+        raise RuntimeError("Install a Chinese font such as Noto Sans CJK SC and restart Matplotlib.")
     plt.rcParams.update({"font.family":[cjk,"DejaVu Sans"],"font.size":8.3,"axes.labelsize":8.5,
                          "text.color":INK,"axes.labelcolor":INK,"axes.edgecolor":FADE,
                          "xtick.color":FADE,"ytick.color":FADE,"axes.linewidth":.65,
@@ -69,6 +71,7 @@ def figure():
         p.spines["left"].set_bounds(*(p.get_yticks()[[0,-1]]))
     fig.savefig(ROOT/"rotation.png",dpi=600,facecolor="white")
     fig.savefig(ROOT/"rotation.svg",facecolor="white")
+    fig.savefig(ROOT/"rotation.pdf",facecolor="white")
     plt.close(fig)
 
 
