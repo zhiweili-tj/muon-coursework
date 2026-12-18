@@ -1,0 +1,11 @@
+# Local environments and generated runs
+.venv/
+.venv-*/
+__pycache__/
+*.py[cod]
+.DS_Store
+/reproduced/
+# Public datasets fetched locally
+/preparation/coursework_completion_20261112/data/*-ubyte.gz
+/preparation/supplement_plan_20261115/data/mnist/*-ubyte.gz
+/preparation/experiments/data/tinyshakespeare.txt
