@@ -95,7 +95,7 @@ def plot(path, folder, forks=None):
     for path0 in gains.T:
         left.plot(DELAYS,path0,color="#889DA0",lw=.6,alpha=.60)
     left.plot(DELAYS,med,color=TEAL,lw=1.7,marker="D",ms=3.8)
-    left.set(xlim=(-.9,33.3),xticks=DELAYS,yticks=[0,5,10,15],xlabel="替换后的相对步数",ylabel="训练损失相对降幅（%）")
+    left.set(xlim=(-.9,33.3),xticks=DELAYS,yticks=[0,5,10,15],xlabel="替换后的相对步数",ylabel="两组训练损失相对差（%）")
     last=effects["loss"]["final"]
     center=np.median(last)
     end.spines["left"].set_visible(False)
@@ -125,7 +125,7 @@ def plot(path, folder, forks=None):
     if np.any(raw==0): raise ValueError("Update directional labels to also name ties.")
     for x,align,color,mask,label in [(-4.95,"left",COPPER,raw<0,"始终用动量"),(8.4,"right",TEAL,raw>0,"只换一步方向")]:
         right.text(x,.94,label+" "+str(mask.sum())+" 对",transform=right.get_xaxis_transform(),ha=align,va="top",fontsize=7.85,color=color)
-    right.set(yticks=[],xticks=[-4,-2,0,2,4,6,8],xlabel="训练损失相对降幅（%）")
+    right.set(yticks=[],xticks=[-4,-2,0,2,4,6,8],xlabel="两组训练损失相对差（%）")
     right.spines["left"].set_visible(False)
     # Compare the displayed seed summary to the unaggregated terminal observations.
     # The two units of observation intentionally receive different panels.

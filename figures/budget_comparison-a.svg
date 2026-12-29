@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="76.0000mm" height="39.0000mm" viewBox="0 0 215.43307086614175 110.55118110236221">
+<title>测试交叉熵差（Muon 减 AdamW）</title>
+<desc>测试交叉熵差（Muon 减 AdamW）</desc>
+<rect x="0" y="0" width="215.43307086614175" height="110.55118110236221" fill="#FFFFFF" stroke="none" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1" y="10" text-anchor="start" fill="#273E4B" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="500" font-size="8.4" textLength="14.784000000000002" lengthAdjust="spacingAndGlyphs">S3a</text>
+<text x="22" y="10" text-anchor="start" fill="#445B68" font-family="PingFang SC, Heiti SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="8.35" textLength="136.0883" lengthAdjust="spacingAndGlyphs">测试交叉熵差（Muon 减 AdamW）</text>
+<path d="M 1.00000 55.50000 L 213.43307 55.50000" fill="none" stroke="#E1E9E9" stroke-width="0.47" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 86.20000 18.50000 L 86.20000 92.50000" fill="none" stroke="#D8E2E5" stroke-width="0.43" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="86.2" y="105.6" text-anchor="middle" fill="#445B68" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="400" font-size="8.15" textLength="20.749900000000004" lengthAdjust="spacingAndGlyphs">−0.03</text>
+<path d="M 126.80000 18.50000 L 126.80000 92.50000" fill="none" stroke="#D8E2E5" stroke-width="0.43" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="126.8" y="105.6" text-anchor="middle" fill="#445B68" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="400" font-size="8.15" textLength="20.749900000000004" lengthAdjust="spacingAndGlyphs">−0.02</text>
+<path d="M 167.40000 18.50000 L 167.40000 92.50000" fill="none" stroke="#D8E2E5" stroke-width="0.43" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="167.4" y="105.6" text-anchor="middle" fill="#445B68" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="400" font-size="8.15" textLength="20.749900000000004" lengthAdjust="spacingAndGlyphs">−0.01</text>
+<path d="M 208.00000 18.50000 L 208.00000 92.50000" fill="none" stroke="#778F9A" stroke-width="0.82" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="208" y="105.6" text-anchor="middle" fill="#445B68" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="400" font-size="8.15" textLength="4.5314000000000005" lengthAdjust="spacingAndGlyphs">0</text>
+<text x="1" y="38.35" text-anchor="start" fill="#273E4B" font-family="PingFang SC, Heiti SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="8.35" textLength="33.4" lengthAdjust="spacingAndGlyphs">手写数字</text>
+<text x="73" y="30.3" text-anchor="end" fill="#445B68" font-family="PingFang SC, Heiti SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="8.15" textLength="28.247900000000005" lengthAdjust="spacingAndGlyphs">3600 步</text>
+<path d="M 141.81164 27.50000 L 185.10363 27.50000" fill="none" stroke="#0D7975" stroke-width="1.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 141.81164 24.95000 L 141.81164 30.05000" fill="none" stroke="#0D7975" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 185.10363 24.95000 L 185.10363 30.05000" fill="none" stroke="#0D7975" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 160.09763 27.50000 L 163.45763 24.14000 L 166.81763 27.50000 L 163.45763 30.86000 Z " fill="#0D7975" stroke="none" stroke-width="0.55" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="73" y="46.3" text-anchor="end" fill="#445B68" font-family="PingFang SC, Heiti SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="8.15" textLength="19.2177" lengthAdjust="spacingAndGlyphs">10 秒</text>
+<path d="M 141.28379 43.50000 L 205.02220 43.50000" fill="none" stroke="#0D7975" stroke-width="1.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 141.28379 40.95000 L 141.28379 46.05000" fill="none" stroke="#0D7975" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 205.02220 40.95000 L 205.02220 46.05000" fill="none" stroke="#0D7975" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 169.79300 43.50000 L 173.15300 40.14000 L 176.51300 43.50000 L 173.15300 46.86000 Z " fill="#0D7975" stroke="none" stroke-width="0.55" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1" y="78.35" text-anchor="start" fill="#273E4B" font-family="PingFang SC, Heiti SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="8.35" textLength="33.4" lengthAdjust="spacingAndGlyphs">服饰分类</text>
+<text x="73" y="70.3" text-anchor="end" fill="#445B68" font-family="PingFang SC, Heiti SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="8.15" textLength="28.247900000000005" lengthAdjust="spacingAndGlyphs">3600 步</text>
+<path d="M 95.43438 67.50000 L 136.13066 67.50000" fill="none" stroke="#C05932" stroke-width="1.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 95.43438 64.95000 L 95.43438 70.05000" fill="none" stroke="#C05932" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 136.13066 64.95000 L 136.13066 70.05000" fill="none" stroke="#C05932" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 112.42252 67.50000 L 115.78252 64.14000 L 119.14252 67.50000 L 115.78252 70.86000 Z " fill="#C05932" stroke="none" stroke-width="0.55" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="73" y="86.3" text-anchor="end" fill="#445B68" font-family="PingFang SC, Heiti SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="8.15" textLength="19.2177" lengthAdjust="spacingAndGlyphs">10 秒</text>
+<path d="M 83.17645 83.50000 L 143.52350 83.50000" fill="none" stroke="#C05932" stroke-width="1.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 83.17645 80.95000 L 83.17645 86.05000" fill="none" stroke="#C05932" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 143.52350 80.95000 L 143.52350 86.05000" fill="none" stroke="#C05932" stroke-width="0.9" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 109.98997 83.50000 L 113.34997 80.14000 L 116.70997 83.50000 L 113.34997 86.86000 Z " fill="#C05932" stroke="none" stroke-width="0.55" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

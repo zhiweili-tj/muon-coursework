@@ -1,4 +1,4 @@
-"""Figure 2. Compare the computed direction to both factors and measure the exact factor discrepancy.
+"""Figure 3. Compare the computed direction to both factors and measure the exact factor discrepancy.
 
 Inputs are the full paired outputs of check_regression.py and its --exact-polar replay.
 Each position (seed, covariance condition, update) is counted once. Empirical survival

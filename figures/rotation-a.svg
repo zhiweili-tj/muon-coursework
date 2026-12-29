@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="76.0000mm" height="39.0000mm" viewBox="0 0 215.43307086614175 110.55118110236221">
+<title>换基后的相对轨迹偏移</title>
+<desc>换基后的相对轨迹偏移</desc>
+<rect x="0" y="0" width="215.43307086614175" height="110.55118110236221" fill="#FFFFFF" stroke="none" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1" y="10" text-anchor="start" fill="#273E4B" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="500" font-size="8.4" textLength="14.784000000000002" lengthAdjust="spacingAndGlyphs">S2a</text>
+<text x="22" y="10" text-anchor="start" fill="#445B68" font-family="PingFang SC, Heiti SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="8.35" textLength="50.1" lengthAdjust="spacingAndGlyphs">相对轨迹偏移</text>
+<path d="M 24.00000 93.00000 L 209.00000 93.00000" fill="none" stroke="#83979F" stroke-width="0.67" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="19" y="95.75" text-anchor="end" fill="#445B68" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="400" font-size="8.1" textLength="12.6036" lengthAdjust="spacingAndGlyphs">0%</text>
+<path d="M 24.00000 75.20000 L 209.00000 75.20000" fill="none" stroke="#DBE4E5" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="19" y="77.95" text-anchor="end" fill="#445B68" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="400" font-size="8.1" textLength="17.1072" lengthAdjust="spacingAndGlyphs">10%</text>
+<path d="M 24.00000 57.40000 L 209.00000 57.40000" fill="none" stroke="#DBE4E5" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="19" y="60.15" text-anchor="end" fill="#445B68" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="400" font-size="8.1" textLength="17.1072" lengthAdjust="spacingAndGlyphs">20%</text>
+<path d="M 24.00000 39.60000 L 209.00000 39.60000" fill="none" stroke="#DBE4E5" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="19" y="42.35" text-anchor="end" fill="#445B68" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="400" font-size="8.1" textLength="17.1072" lengthAdjust="spacingAndGlyphs">30%</text>
+<path d="M 24.00000 21.80000 L 209.00000 21.80000" fill="none" stroke="#DBE4E5" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="19" y="24.549999999999997" text-anchor="end" fill="#445B68" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="400" font-size="8.1" textLength="17.1072" lengthAdjust="spacingAndGlyphs">40%</text>
+<path d="M 46.00000 22.00000 L 46.00000 96.00000" stroke-dasharray="1 2" fill="none" stroke="#C7D5DA" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="31" y="106.8" text-anchor="middle" fill="#445B68" font-family="PingFang SC, Heiti SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="8.2" textLength="16.4" lengthAdjust="spacingAndGlyphs">置换</text>
+<text x="58.0" y="106.8" text-anchor="middle" fill="#445B68" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="400" font-size="8.2" textLength="7.839199999999999" lengthAdjust="spacingAndGlyphs">0°</text>
+<text x="82.5" y="106.8" text-anchor="middle" fill="#445B68" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="400" font-size="8.2" textLength="12.398399999999999" lengthAdjust="spacingAndGlyphs">15°</text>
+<text x="107.0" y="106.8" text-anchor="middle" fill="#445B68" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="400" font-size="8.2" textLength="12.398399999999999" lengthAdjust="spacingAndGlyphs">30°</text>
+<text x="131.5" y="106.8" text-anchor="middle" fill="#445B68" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="400" font-size="8.2" textLength="12.398399999999999" lengthAdjust="spacingAndGlyphs">45°</text>
+<text x="156.0" y="106.8" text-anchor="middle" fill="#445B68" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="400" font-size="8.2" textLength="12.398399999999999" lengthAdjust="spacingAndGlyphs">60°</text>
+<text x="205.0" y="106.8" text-anchor="middle" fill="#445B68" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="400" font-size="8.2" textLength="12.398399999999999" lengthAdjust="spacingAndGlyphs">90°</text>
+<path d="M 135.00000 58.00000 L 149.00000 58.00000" fill="none" stroke="#C05932" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="142" cy="58.0" r="1.55" fill="#C05932" stroke="#C05932" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="154" y="60.9" text-anchor="start" fill="#445B68" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="400" font-size="8.2" textLength="29.167399999999997" lengthAdjust="spacingAndGlyphs">AdamW</text>
+<g opacity="0.72">
+<path d="M 58.00000 93.00000 L 82.50000 49.02658 L 107.00000 39.96531 L 131.50000 34.94625 L 156.00000 35.01870 L 205.00000 34.82092 L 205.00000 26.65130 L 156.00000 31.57928 L 131.50000 31.47033 L 107.00000 30.90985 L 82.50000 38.33009 L 58.00000 93.00000 Z " fill="#F7E4DA" stroke="none" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M 58.00000 93.00000 L 82.50000 44.06605 L 107.00000 33.62132 L 131.50000 33.21225 L 156.00000 34.05530 L 205.00000 27.90478" fill="none" stroke="#C05932" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="58.0" cy="93.0" r="1.7" fill="#C05932" stroke="#C05932" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="82.5" cy="44.066054342693604" r="1.7" fill="#C05932" stroke="#C05932" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="107.0" cy="33.621319854428016" r="1.7" fill="#C05932" stroke="#C05932" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="131.5" cy="33.212247718940766" r="1.7" fill="#C05932" stroke="#C05932" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="156.0" cy="34.05529833975578" r="1.7" fill="#C05932" stroke="#C05932" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="205.0" cy="27.904779266931016" r="1.7" fill="#C05932" stroke="#C05932" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="28" cy="92.99999999999999" r="1.75" fill="#FFFFFF" stroke="#C05932" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 135.00000 69.50000 L 149.00000 69.50000" stroke-dasharray="3 2.8" fill="none" stroke="#0D7975" stroke-width="1.1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 140.14000 69.50000 L 142.00000 67.64000 L 143.86000 69.50000 L 142.00000 71.36000 Z " fill="#0D7975" stroke="#0D7975" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="154" y="72.4" text-anchor="start" fill="#445B68" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="400" font-size="8.2" textLength="20.967399999999998" lengthAdjust="spacingAndGlyphs">Muon</text>
+<g opacity="0.72">
+<path d="M 58.00000 93.00000 L 82.50000 93.00000 L 107.00000 93.00000 L 131.50000 93.00000 L 156.00000 93.00000 L 205.00000 93.00000 L 205.00000 93.00000 L 156.00000 93.00000 L 131.50000 93.00000 L 107.00000 93.00000 L 82.50000 93.00000 L 58.00000 93.00000 Z " fill="#D8EFEC" stroke="none" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<path d="M 58.00000 93.00000 L 82.50000 93.00000 L 107.00000 93.00000 L 131.50000 93.00000 L 156.00000 93.00000 L 205.00000 93.00000" stroke-dasharray="3 2.8" fill="none" stroke="#0D7975" stroke-width="1.25" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 55.96000 93.00000 L 58.00000 90.96000 L 60.04000 93.00000 L 58.00000 95.04000 Z " fill="#0D7975" stroke="#0D7975" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 80.46000 93.00000 L 82.50000 90.96000 L 84.54000 93.00000 L 82.50000 95.04000 Z " fill="#0D7975" stroke="#0D7975" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 104.96000 93.00000 L 107.00000 90.96000 L 109.04000 93.00000 L 107.00000 95.04000 Z " fill="#0D7975" stroke="#0D7975" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 129.46000 93.00000 L 131.50000 90.96000 L 133.54000 93.00000 L 131.50000 95.04000 Z " fill="#0D7975" stroke="#0D7975" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 153.96000 93.00000 L 156.00000 90.96000 L 158.04000 93.00000 L 156.00000 95.04000 Z " fill="#0D7975" stroke="#0D7975" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 202.96000 93.00000 L 205.00000 90.96000 L 207.04000 93.00000 L 205.00000 95.04000 Z " fill="#0D7975" stroke="#0D7975" stroke-width="0.6" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 31.90000 93.00000 L 34.00000 90.90000 L 36.10000 93.00000 L 34.00000 95.10000 Z " fill="#FFFFFF" stroke="#0D7975" stroke-width="0.8" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="58.0" cy="93.0" r="3.3" fill="none" stroke="#C05932" stroke-width="0.65" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

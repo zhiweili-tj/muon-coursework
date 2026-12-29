@@ -240,7 +240,7 @@ def anytime_plot():
                loc="lower center", bbox_to_anchor=(.52,.002), ncol=3, frameon=False,
                fontsize=7.7, columnspacing=1.35, handlelength=2, handletextpad=.45)
     export(fig, "anytime")
-    # The appendix reports the four paired Brier estimates per task as a table.
+    # The archived table contains four paired Brier estimates per task.
     brier = [r for r in read_records("anytime/records/estimates.csv") if r["metric"] == "brier"]
     assert len(brier) == 8
     write_table("anytime_brier.csv", brier)

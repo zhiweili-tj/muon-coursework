@@ -2,13 +2,13 @@
 
 [返回仓库首页](../README.md) · [定稿的复算命令](../docs/figures-and-tables.md) · [训练准备](../docs/training.md)
 
-## 定稿用到的实验
+## 论文与复现指南中的实验
 
-| 论文位置 | 这个目录的作用 | 设计与记录 |
+| 位置 | 这个目录的作用 | 设计与记录 |
 | --- | --- | --- |
-| 第 3 至 5 页、图 B3 | 为正文的矩阵回归提供数据生成器与参考终点，比较旋转前后的训练路径 | [实验设计](rotation/README.md) · [实现](rotation/run_rotation.py) · [终点](rotation/endpoints.csv) · [图 B3](rotation/rotation.pdf) |
-| 第 15 页步长次序对照 | 取 3600 步日程的前 1200 步，对调两个区段 | [设计](warmup/EXCHANGE.md) · [原始曲线](warmup/exchange_curves.csv) · [汇总](warmup/exchange_effects.csv) |
-| 第 15 页字符预测 | 在同一批 4096 个验证位置上改变可见上文长度，比较六对模型 | [设计](context/DESIGN.md) · [逐种子结果](context/results.csv) · [配对差](context/effects.csv) · [训练脚本](context/run_context.py) |
+| 正文矩阵回归与补充研究图 S2 | 为正文提供数据生成器与参考终点，另比较换基前后的训练路径和预测风险 | [实验设计](rotation/README.md) · [实现](rotation/run_rotation.py) · [终点](rotation/endpoints.csv) · [图 S2a](../figures/rotation-a.pdf) · [图 S2b](../figures/rotation-b.pdf) |
+| [复现指南](../docs/figures-and-tables.md)中的预热阶段步长次序对照 | 取 3600 步日程的前 1200 步，对调第 31–90 步与第 271–330 步的学习率系数 | [设计](warmup/EXCHANGE.md) · [原始曲线](warmup/exchange_curves.csv) · [汇总](warmup/exchange_effects.csv) |
+| 补充研究表 S4 的字符预测 | 在同一批 4096 个验证位置上改变可见上文长度，比较六对模型 | [设计](context/DESIGN.md) · [逐种子结果](context/results.csv) · [配对差](context/effects.csv) · [训练脚本](context/run_context.py) |
 
 ## 其他对照及早期实验
 

@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="76.0000mm" height="39.0000mm" viewBox="0 0 215.43307086614175 110.55118110236221">
+<title>旋转 90° 后的终点超额风险比</title>
+<desc>旋转 90° 后的终点超额风险比</desc>
+<rect x="0" y="0" width="215.43307086614175" height="110.55118110236221" fill="#FFFFFF" stroke="none" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="1" y="10" text-anchor="start" fill="#273E4B" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="500" font-size="8.4" textLength="15.246000000000002" lengthAdjust="spacingAndGlyphs">S2b</text>
+<text x="22" y="10" text-anchor="start" fill="#445B68" font-family="PingFang SC, Heiti SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="8.35" textLength="113.6268" lengthAdjust="spacingAndGlyphs">旋转 90° 后的终点超额风险比</text>
+<path d="M 54.00000 20.00000 L 54.00000 94.00000" fill="none" stroke="#84979F" stroke-width="0.72" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="54.0" y="106.8" text-anchor="middle" fill="#445B68" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="400" font-size="8.2" textLength="4.5592" lengthAdjust="spacingAndGlyphs">1</text>
+<path d="M 91.00000 20.00000 L 91.00000 94.00000" fill="none" stroke="#D8E2E5" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="91.0" y="106.8" text-anchor="middle" fill="#445B68" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="400" font-size="8.2" textLength="4.5592" lengthAdjust="spacingAndGlyphs">2</text>
+<path d="M 128.00000 20.00000 L 128.00000 94.00000" fill="none" stroke="#D8E2E5" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="128.0" y="106.8" text-anchor="middle" fill="#445B68" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="400" font-size="8.2" textLength="4.5592" lengthAdjust="spacingAndGlyphs">4</text>
+<path d="M 165.00000 20.00000 L 165.00000 94.00000" fill="none" stroke="#D8E2E5" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="165.0" y="106.8" text-anchor="middle" fill="#445B68" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="400" font-size="8.2" textLength="4.5592" lengthAdjust="spacingAndGlyphs">8</text>
+<path d="M 202.00000 20.00000 L 202.00000 94.00000" fill="none" stroke="#D8E2E5" stroke-width="0.45" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="202.0" y="106.8" text-anchor="middle" fill="#445B68" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="400" font-size="8.2" textLength="9.1184" lengthAdjust="spacingAndGlyphs">16</text>
+<text x="28" y="33.699999999999996" text-anchor="end" fill="#445B68" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="400" font-size="8.2" textLength="18.253199999999996" lengthAdjust="spacingAndGlyphs">κ = 1</text>
+<path d="M 47.06854 25.35000 L 64.08543 25.35000" fill="none" stroke="#C05932" stroke-width="0.79" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 47.06854 23.15000 L 47.06854 27.55000" fill="none" stroke="#C05932" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 64.08543 23.15000 L 64.08543 27.55000" fill="none" stroke="#C05932" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 50.99448 21.35000 L 56.71715 21.35000 L 56.71715 29.35000 L 50.99448 29.35000 Z " fill="#F9DCCE" stroke="#C05932" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 53.69270 21.35000 L 53.69270 29.35000" fill="none" stroke="#C05932" stroke-width="1.58" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 54.00000 36.45000 L 54.00000 36.45000" fill="none" stroke="#0D7975" stroke-width="0.79" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 54.00000 34.25000 L 54.00000 38.65000" fill="none" stroke="#0D7975" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 54.00000 34.25000 L 54.00000 38.65000" fill="none" stroke="#0D7975" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 54.00000 32.45000 L 54.00000 32.45000 L 54.00000 40.45000 L 54.00000 40.45000 Z " fill="#C8E8E3" stroke="#0D7975" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 54.00000 32.45000 L 54.00000 40.45000" fill="none" stroke="#0D7975" stroke-width="1.58" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1.00000 44.35000 L 214.00000 44.35000" fill="none" stroke="#EDF1F2" stroke-width="0.52" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="28" y="60.599999999999994" text-anchor="end" fill="#445B68" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="400" font-size="8.2" textLength="22.812399999999997" lengthAdjust="spacingAndGlyphs">κ = 16</text>
+<path d="M 57.86901 52.25000 L 155.80549 52.25000" fill="none" stroke="#C05932" stroke-width="0.79" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 57.86901 50.05000 L 57.86901 54.45000" fill="none" stroke="#C05932" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 155.80549 50.05000 L 155.80549 54.45000" fill="none" stroke="#C05932" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 67.06026 48.25000 L 103.67904 48.25000 L 103.67904 56.25000 L 67.06026 56.25000 Z " fill="#F9DCCE" stroke="#C05932" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 77.48889 48.25000 L 77.48889 56.25000" fill="none" stroke="#C05932" stroke-width="1.58" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 54.00000 63.35000 L 54.00000 63.35000" fill="none" stroke="#0D7975" stroke-width="0.79" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 54.00000 61.15000 L 54.00000 65.55000" fill="none" stroke="#0D7975" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 54.00000 61.15000 L 54.00000 65.55000" fill="none" stroke="#0D7975" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 54.00000 59.35000 L 54.00000 59.35000 L 54.00000 67.35000 L 54.00000 67.35000 Z " fill="#C8E8E3" stroke="#0D7975" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 54.00000 59.35000 L 54.00000 67.35000" fill="none" stroke="#0D7975" stroke-width="1.58" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 1.00000 71.25000 L 214.00000 71.25000" fill="none" stroke="#EDF1F2" stroke-width="0.52" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="28" y="87.49999999999999" text-anchor="end" fill="#445B68" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="400" font-size="8.2" textLength="22.812399999999997" lengthAdjust="spacingAndGlyphs">κ = 64</text>
+<path d="M 131.95109 79.15000 L 206.97895 79.15000" fill="none" stroke="#C05932" stroke-width="0.79" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 131.95109 76.95000 L 131.95109 81.35000" fill="none" stroke="#C05932" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 206.97895 76.95000 L 206.97895 81.35000" fill="none" stroke="#C05932" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 166.26838 75.15000 L 191.01247 75.15000 L 191.01247 83.15000 L 166.26838 83.15000 Z " fill="#F9DCCE" stroke="#C05932" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 176.08111 75.15000 L 176.08111 83.15000" fill="none" stroke="#C05932" stroke-width="1.58" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 54.00000 90.25000 L 54.00000 90.25000" fill="none" stroke="#0D7975" stroke-width="0.79" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 54.00000 88.05000 L 54.00000 92.45000" fill="none" stroke="#0D7975" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 54.00000 88.05000 L 54.00000 92.45000" fill="none" stroke="#0D7975" stroke-width="0.85" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 54.00000 86.25000 L 54.00000 86.25000 L 54.00000 94.25000 L 54.00000 94.25000 Z " fill="#C8E8E3" stroke="#0D7975" stroke-width="0.7" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 54.00000 86.25000 L 54.00000 94.25000" fill="none" stroke="#0D7975" stroke-width="1.58" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

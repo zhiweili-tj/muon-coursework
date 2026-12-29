@@ -1,4 +1,4 @@
-"""Draw the paired local-gain and full-training comparisons in Appendix A."""
+"""Draw the paired local-gain and full-training comparisons from the original experiment."""
 import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt

@@ -17,12 +17,14 @@ INPUTS = (
     "fashion_schedule_trajectory", "fashion_schedule_confirm_runs",
 )
 STEPS = [
-    ("图 1", "plot_local_descent"),
-    ("图 2", "check_regression", "check_regression --exact-polar", "plot_regression_directions"),
-    ("图 3", "one_step_followup", "fork_effect_scales", "plot_fork_persistence"),
-    ("表 1", "regression_grid_check run"),
-    ("表 2", "summarize_paired_time_rates"),
-    ("图 4", "confirm_fashion_schedule summarize --output results", "plot_fashion_schedule"),
+    ("图 1", "redraw 1 --output figures"),
+    ("图 3", "check_regression", "check_regression --exact-polar", "redraw 3 --output figures"),
+    ("图 5", "one_step_followup", "fork_effect_scales", "redraw 5 --output figures"),
+    ("损失回升的逐步记录", "direction_linesearch", "trace_loss_rises"),
+    ("表 3", "regression_grid_check run"),
+    ("表 4", "momentum_sweep run"),
+    ("表 6", "summarize_paired_time_rates"),
+    ("图 8", "confirm_fashion_schedule summarize --output results", "redraw 8 --output figures"),
 ]
 
 
@@ -34,23 +36,43 @@ def read(folder, stem):
 def show_results(folder):
     distances = read(folder, "regression_exact_polar")
     count = sum(float(row["exact_polar_distance"]) >= 1 for row in distances)
-    print(f"图 2   两个极因子的距离至少为 1 的位置有 {count}/{len(distances)} 个")
+    print(f"图 3   两个极因子的距离至少为 1 的位置有 {count}/{len(distances)} 个")
+    cases = read(folder, "matched_loss_rises")
+    over = sum(row["reason"] == "overshoot" for row in cases)
+    print(f"损失回升  {len(cases)} 次中有 {over} 次步长超过下降区间")
+    intervals = read(folder, "fork_interval_changes")
+    for field, step in (("horizon", "4"), ("step", "96")):
+        sample = [r for r in intervals if r[field] == step]
+        n = sum(int(r["reference_dropped_more"]) for r in sample)
+        name = "相对第 4 步" if field == "horizon" else "第 96 步"
+        print(f"表 2   到{name}时，始终用动量的一组累计降得更多的有 {n}/{len(sample)} 对")
     gains = {r["checkpoint"]: float(r["paired_gain_pct_median"])
              for r in read(folder, "fork_effect_scales_summary")
              if (r["stratum"], r["level"], r["metric"]) == ("all", "all", "loss")}
-    print(f"图 3   训练损失的相对差中位数从 {gains['1']:.2f}% 降至 {gains['final']:.2f}%")
+    print(f"图 5   训练损失的相对差中位数从 {gains['1']:.2f}% 降至 {gains['final']:.2f}%")
     risks = {r["metric"]: float(r["geometric_mean"])
              for r in read(folder, "regression_prediction_risk") if r["condition"] == "all"}
-    print(f"表 1   17 档选参后，有动量组与无动量组的超额风险比为 {risks['excess_risk']:.2f}，"
+    print(f"表 3   17 档选参后，0.95 组与零动量组的超额风险比为 {risks['excess_risk']:.2f}，"
           f"总预测损失比为 {risks['prediction_risk']:.3f}")
+    comparison = read(folder, "momentum_sweep_summary")
+    for row in comparison:
+        if row["condition"] == "all" and row["metric"] == "prediction":
+            beta = float(row["beta"])
+            ratio = float(row["ratio"])
+            print(f"表 4   动量系数 {beta:.2f}，总预测损失与零动量之比 {ratio:.4f}")
     for r in read(folder, "paired_time_rates_summary"):
         large, small = float(r["mean_timed_large_ce"]), float(r["mean_timed_small_ce"])
         task = {"mnist": "MNIST", "fashion": "Fashion-MNIST"}[r["dataset"]]
-        print(f"表 2   {task} 的测试交叉熵从 {large:.4f} 降至 {small:.4f}，"
-              f"降幅 {(large-small)/large:.1%}")
+        delta = float(r["mean_timed_delta"])
+        lo, hi = float(r["timed_delta_ci95_low"]), float(r["timed_delta_ci95_high"])
+        print(f"表 6   {task} 正式训练 10 秒，平均测试交叉熵（纳特/图）小峰值 {small:.4f}，"
+              f"大峰值 {large:.4f}，小减大 {delta:+.4f}，95% 配对区间 [{lo:.4f}, {hi:.4f}]，"
+              f"相对差 {delta/large:+.1%}")
     contrast = next(r for r in read(folder, "fashion_schedule_confirm_summary")
                     if r["contrast"] == "interaction")
-    print(f"图 4   换成长日程后，大峰值组的验证交叉熵比小峰值组多升 {-float(contrast['mean']):.5f}")
+    print(f"图 8b   第 20000 步，长日程减短日程的验证交叉熵增量之差（小峰值减大峰值）"
+          f"{float(contrast['mean']):+.5f}，95% 配对区间 "
+          f"[{float(contrast['lower95']):.5f}, {float(contrast['upper95']):.5f}]")
 
 
 def main():

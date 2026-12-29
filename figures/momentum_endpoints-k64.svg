@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="46.8000mm" height="46.0000mm" viewBox="0 0 132.66141732283464 130.39370078740157">
+<title>条件数 64 时第 96 步的平均超额风险与配对风险比</title>
+<desc>条件数 64 时第 96 步的平均超额风险与配对风险比</desc>
+<rect x="0" y="0" width="132.66141732283464" height="130.39370078740157" fill="#FFFFFF" stroke="none" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="67.2" y="9.5" text-anchor="middle" fill="#273E4B" font-family="PingFang SC, Heiti SC, Microsoft YaHei, Noto Sans CJK SC, sans-serif" font-weight="400" font-size="8.65" textLength="37.6967" lengthAdjust="spacingAndGlyphs">条件数 64</text>
+<path d="M 3.00000 20.20000 L 130.00000 20.20000" fill="none" stroke="#DBE4E5" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 3.00000 44.80000 L 130.00000 44.80000" fill="none" stroke="#DBE4E5" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 3.00000 69.40000 L 130.00000 69.40000" fill="none" stroke="#DBE4E5" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 3.00000 94.00000 L 130.00000 94.00000" fill="none" stroke="#DBE4E5" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 13.10000 29.98480 L 70.09378 66.64065 L 122.10000 70.27124" fill="none" stroke="#0D7975" stroke-width="1.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 10.00000 29.98480 L 13.10000 29.98480" fill="none" stroke="#0D7975" stroke-width="0.86" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="70.0937832355568" cy="66.64065496381656" r="1.93" fill="#0D7975" stroke="#FFFFFF" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="122.1" cy="70.27123675191766" r="1.93" fill="#0D7975" stroke="#FFFFFF" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 13.10000 28.79934 L 70.09378 88.27893 L 122.10000 79.83067" stroke-dasharray="3.45 2.15" fill="none" stroke="#C05932" stroke-width="1.18" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 10.00000 28.79934 L 13.10000 28.79934" fill="none" stroke="#C05932" stroke-width="0.86" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 67.69378 88.27893 L 70.09378 85.87893 L 72.49378 88.27893 L 70.09378 90.67893 Z " fill="#FFFFFF" stroke="#C05932" stroke-width="0.86" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 119.70000 79.83067 L 122.10000 77.43067 L 124.50000 79.83067 L 122.10000 82.23067 Z " fill="#FFFFFF" stroke="#C05932" stroke-width="0.86" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 3.00000 112.00000 L 130.00000 112.00000" fill="none" stroke="#D8E2E5" stroke-width="0.4" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="13.1" y="106.8" text-anchor="middle" fill="#445B68" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="400" font-size="8.1" textLength="15.762599999999999" lengthAdjust="spacingAndGlyphs">0.03</text>
+<text x="13.1" y="124" text-anchor="middle" fill="#0D7975" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="500" font-size="8.65" textLength="16.8329" lengthAdjust="spacingAndGlyphs">0.91</text>
+<text x="70.0937832355568" y="106.8" text-anchor="middle" fill="#445B68" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="400" font-size="8.1" textLength="11.258999999999999" lengthAdjust="spacingAndGlyphs">0.1</text>
+<text x="70.0937832355568" y="124" text-anchor="middle" fill="#C05932" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="500" font-size="8.65" textLength="16.8329" lengthAdjust="spacingAndGlyphs">6.85</text>
+<text x="122.1" y="106.8" text-anchor="middle" fill="#445B68" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="400" font-size="8.1" textLength="11.258999999999999" lengthAdjust="spacingAndGlyphs">0.3</text>
+<text x="122.1" y="124" text-anchor="middle" fill="#C05932" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="500" font-size="8.65" textLength="16.8329" lengthAdjust="spacingAndGlyphs">2.44</text>
+</svg>
